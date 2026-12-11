@@ -1,0 +1,28 @@
+<html>
+ <body>
+ <textarea cols="90" rows="24">
+ <html>
+
+<html>
+<body>
+<p style="color:green;"> MENU </p>
+<p style="color:red;"> kolor czerwony </p>
+<p style="color:blue;"> kolor niebieski </p>
+</html>
+</body>
+<input type="button" name="kisielow" value="Oblicz" onclick="fun_kis()" />
+ <script>
+ function fun_kis() {
+ var x_kis = prompt("Podaj kolor", "");
+ if(x_kis == 1 || x_kis.toLowerCase() == "czerwony") {
+document.write('<h1 style="color:red;">wczytałeś kolor czerwony</h1><br />'); }
+ else if(x_kis == 2 || x_kis.toLowerCase() == "niebieski") {
+document.write('<h2 style="color:blue;"> wczytałeś kolor niebieski</h2><br />');
+}
+}
+</script>
+<!-- kisielow z39 -->
+
+ </textarea>
+ </body>
+</html>
